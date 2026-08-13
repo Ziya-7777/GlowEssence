@@ -89,3 +89,50 @@ color:#fff;
 opacity:.5;
 cursor:not-allowed;
 }
+
+/* ============================= */
+/* RESPONSIVE MEDIA QUERIES */
+/* ============================= */
+
+@media (max-width: 900px) {
+  .ge-section-heading {
+    padding: 36px 0;
+  }
+
+  .ge-section-heading h2 {
+    font-size: 2.3rem;
+  }
+
+  .ge-controls {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ge-section-heading h2 {
+    font-size: 1.9rem;
+  }
+
+  .ge-controls {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .ge-controls input,
+  .ge-controls select {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .products-grid {
+    gap: 24px;
+  }
+
+  .pagination {
+    gap: 6px;
+  }
+
+  .pagination button {
+    padding: 8px 12px;
+  }
+}

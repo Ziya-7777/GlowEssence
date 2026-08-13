@@ -492,8 +492,11 @@
 
 .ge-home-banner-content {
   position: relative;
-  z-index: 1;
+  /* sit above the decorative top/bottom wave dividers so the eyebrow
+     text and button are never sliced by them on shorter screens */
+  z-index: 2;
   max-width: 480px;
+  padding: 1.5rem 0;
 }
 
 .ge-home-banner .ge-eyebrow {
@@ -823,11 +826,22 @@
   }
 
   .ge-home-banner {
-    min-height: 260px;
+    min-height: 300px;
+    padding: 3.2rem 1.2rem;
   }
 
   .ge-home-banner h2 {
     font-size: 2rem;
+  }
+
+  .ge-home-banner p {
+    font-size: 0.92rem;
+  }
+
+  /* shrink the decorative wave so it stays within the extra padding
+     above/below and never crowds the eyebrow text or button */
+  .ge-wave-divider {
+    height: 34px;
   }
 
   .ge-stats {

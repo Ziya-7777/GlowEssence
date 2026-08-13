@@ -330,6 +330,40 @@
   }
 }
 
+@media (max-width: 640px) {
+  .ge-admin-page {
+    padding: 1.8rem 1rem 3rem;
+  }
+
+  .ge-admin-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .ge-admin-tabs {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .ge-admin-tabs button {
+    white-space: nowrap;
+    padding: 0.6rem 0.8rem;
+  }
+
+  .ge-admin-catalog-form {
+    flex-direction: column;
+    max-width: 100%;
+  }
+
+  .ge-admin-stat-card {
+    padding: 1rem;
+  }
+
+  .ge-admin-stat-card h3 {
+    font-size: 1.35rem;
+  }
+}
+
 .ge-admin-catalog-form {
   display: flex;
   gap: 0.9rem;

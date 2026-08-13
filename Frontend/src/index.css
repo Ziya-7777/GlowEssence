@@ -28,6 +28,10 @@ html,
 body {
   margin: 0;
   padding: 0;
+  /* guards against any element accidentally overflowing the viewport
+     width on small screens and causing a horizontal scrollbar */
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
 body {
@@ -35,6 +39,12 @@ body {
   color: var(--ge-charcoal);
   background-color: var(--ge-cream);
   -webkit-font-smoothing: antialiased;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
 }
 
 h1,

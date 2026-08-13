@@ -103,6 +103,14 @@
 
 @media(max-width:900px) {
 
+  .ge-categories {
+    padding: 3.5rem 1.2rem;
+  }
+
+  .ge-categories-heading h2 {
+    font-size: 2.4rem;
+  }
+
   .ge-categories-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -110,6 +118,18 @@
 }
 
 @media(max-width:600px) {
+
+  .ge-categories-heading h2 {
+    font-size: 2rem;
+  }
+
+  .ge-categories-heading p {
+    font-size: 0.95rem;
+  }
+
+  .ge-category-card img {
+    height: 260px;
+  }
 
   .ge-categories-grid {
     grid-template-columns: 1fr;
